@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Procurie — Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* Custom Gray Navbar */
+    .bg-gray {
+      background-color: #6c757d; /* Bootstrap gray tone */
+    }
+
+    .navbar .nav-link {
+      color: #f8f9fa !important;
+      font-weight: 500;
+    }
+
+    .navbar .nav-link:hover {
+      color: #ffc107 !important; /* gold hover for contrast */
+    }
+
+    .logo-circle {
+      width: 40px;
+      height: 40px;
+      background: #fff;
+      color: #6c757d;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      font-size: 1.2rem;
+    }
+
+    .promo-card {
+      background: #f8f9fa;
+    }
+
+    .badge-brand {
+      background: #ffc107;
+      color: #212529;
+      font-weight: 600;
+      border-radius: 20px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+	
+	/* New logo square with icon */
+.logo-new {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 1.2rem;
+}
+
+/* Navbar text style */
+.text-logo {
+  font-size: 1.4rem;
+  color: #ffc107; /* subtle gold accent */
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+  </style>
+</head>
+
+<body>
+  <!-- Top bar -->
+  <!-- Top bar in gray -->
+<!-- Top bar in dark gray -->
+<div class="topbar text-light py-1" style="background-color: #343a40;">
+  <div class="container d-flex justify-content-end small">
+    <span class="me-3"><i class="bi bi-telephone"></i> +91 99999 99999</span>
+    <span><i class="bi bi-envelope"></i> hello@procurie.com</span>
+  </div>
+</div>
+
+  <!-- Navbar -->
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-gray">
+  <div class="container">
+    <!-- New logo: gradient square with icon -->
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <div class="logo-new me-2">
+        <i class="bi bi-box-seam"></i>
+      </div>
+      <strong class="text-logo">Procurie</strong>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Solutions</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="solutions.html#software">Software</a></li>
+            <li><a class="dropdown-item" href="solutions.html#strategy">Strategy</a></li>
+            <li><a class="dropdown-item" href="solutions.html#services">Managed Services</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Industries</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="industries.html#retail">Retail</a></li>
+            <li><a class="dropdown-item" href="industries.html#manufacturing">Manufacturing</a></li>
+            <li><a class="dropdown-item" href="industries.html#health">Healthcare</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn-outline-light ms-lg-3 d-none d-lg-inline-block" href="contact.html">Get in Touch</a>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero / Event Banner -->
+  <header class="hero py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="promo-card p-4 rounded shadow-sm">
+            <h1 class="display-6 fw-bold text-primary">THE SUMMIT PROCUREMENT PROS CAN'T AFFORD TO MISS</h1>
+            <p class="lead">Join us for three days of food, music, and connections at <strong>PROCURIE INNOVATE</strong>, procurement’s must-attend summit.</p>
+            <p class="mb-1"><strong>New Orleans | Nov 3–5</strong></p>
+            <p class="text-danger fw-bold">LAST FEW SPOTS LEFT!</p>
+            <a class="btn btn-primary btn-lg mt-2" href="#">Register Now</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="illustration d-flex justify-content-center">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=60"
+              alt="hands illustration" class="img-fluid rounded"
+              style="max-height:320px; object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Attendees marquee / brand strip -->
+  <section class="brand-strip py-2">
+    <div class="container overflow-hidden">
+      <div class="d-flex align-items-center brands">
+        <div class="me-4 px-3 py-2 badge-brand">Attendees Include</div>
+        <div class="mx-3">Southern Company</div>
+        <div class="mx-3">TVA</div>
+        <div class="mx-3">IHG Hotels</div>
+        <div class="mx-3">Coca-Cola</div>
+        <div class="mx-3">Whole Foods</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three feature cards -->
+  <section class="features py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">GEP Software</h5>
+              <p class="card-text">Modern procurement platform with AI-driven sourcing and analytics.</p>
+              <a href="solutions.html#software" class="stretched-link">Learn more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">GEP Strategy</h5>
+              <p class="card-text">Advisory services to optimize procurement strategy and supplier relationships.</p>
+              <a href="solutions.html#strategy" class="stretched-link">Learn more</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Managed Services</h5>
+              <p class="card-text">End-to-end managed procurement services for continuous value delivery.</p>
+              <a href="solutions.html#services" class="stretched-link">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Procurie</h5>
+          <p class="small">Intelligence. Drives Innovation. Global procurement solutions for modern enterprises.</p>
+        </div>
+        <div class="col-md-3">
+          <h6>Company</h6>
+          <ul class="list-unstyled small">
+            <li><a class="text-decoration-none text-light" href="about.html">About</a></li>
+            <li><a class="text-decoration-none text-light" href="careers.html">Careers</a></li>
+            <li><a class="text-decoration-none text-light" href="partners.html">Partners</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6>Contact</h6>
+          <p class="small mb-1"><i class="bi bi-geo-alt"></i> Coimbatore, India</p>
+          <p class="small mb-1"><i class="bi bi-telephone"></i> +91 99999 99999</p>
+          <p class="small"><i class="bi bi-envelope"></i> hello@procurie.com</p>
+        </div>
+        <div class="col-md-2">
+          <h6>Follow</h6>
+          <div class="d-flex gap-2">
+            <a class="text-light" href="#"><i class="bi bi-twitter"></i></a>
+            <a class="text-light" href="#"><i class="bi bi-linkedin"></i></a>
+            <a class="text-light" href="#"><i class="bi bi-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center small mt-4">© <span id="year"></span> Procurie. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
